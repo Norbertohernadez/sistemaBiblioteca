@@ -1,0 +1,4 @@
+Nombre del proyecto: Sistema de Gestión de Biblioteca (sistemaBiblioteca)
+Problema: El control manual de préstamos, devoluciones e inventario de libros provoca retrasos en la atención, extravío de ejemplares y falta de disponibilidad actualizada para los usuarios.
+Objetivo: Desarrollar una plataforma web sencilla que permita consultar el catálogo de libros disponibles, registrar préstamos y llevar el control actualizado del inventario bibliográfico.
+Descripción: Sistema web dirigido a bibliotecas escolares y comunitarias que automatiza la búsqueda de títulos, el registro de lectores y el seguimiento de fechas de entrega de manera rápida y ordenada.
